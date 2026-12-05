@@ -214,6 +214,17 @@ permalink: /publications/
 
     <article class="pub-item">
         <div class="pub-text">
+            <h3 class="pub-title">Performance Evaluation of Nanopore Adaptive Sampling for Targeted Pathogen Surveillance and Metagenomic Profiling in <em>Ixodes scapularis</em></h3>
+            <p class="pub-authors"><span class="author-highlight">Wolujewicz P</span>, Assi B, Khalil N, Matijevic J, Rogers E, Eggers CH, Molaei G</p>
+            <p class="pub-journal"><em>Vector-Borne and Zoonotic Diseases</em> (2026) &mdash; accepted, in press</p>
+            <p class="pub-tags">Nanopore &middot; Tick-borne Pathogens &middot; Metagenomics</p>
+            <div class="pub-links"><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1374458" class="pub-link" target="_blank" rel="noopener">SRA DATA</a></div>
+        </div>
+        <div class="pub-figure"><img src="/assets/images/publications/wolujewicz-2026.png" alt="Tick microbiome composition" loading="lazy"></div>
+    </article>
+
+    <article class="pub-item">
+        <div class="pub-text">
             <h3 class="pub-title">Extracellular vesicle profiling reveals novel autism signatures in patient-derived forebrain organoids</h3>
             <p class="pub-authors">Stankovic I, Smit P, Cross J, Rai A, <span class="author-highlight">Wolujewicz P</span>, Greening D, Colak D</p>
             <p class="pub-journal"><em>Translational Psychiatry</em> (2025) 15(1):393</p>
