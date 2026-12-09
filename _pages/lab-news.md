@@ -332,6 +332,15 @@ permalink: /lab-news/
 
         <article class="news-item">
             <div>
+                <div class="news-date">December 2026</div>
+                <h3 class="news-title">Jesse Matijevic Presents at NMCA 2026</h3>
+                <p class="news-description">Jesse Matijevic gave a platform talk on optimizing high molecular weight DNA extraction from individual <em>Ixodes scapularis</em> for long-read pathogen genome assembly at the 72nd Northeastern Mosquito Control Association meeting in Mystic, CT. The work, done with the Connecticut Agricultural Experiment Station's Tick Testing Laboratory, preserves fragment length from single ticks for strain-level assembly of <em>Borrelia burgdorferi</em> and <em>Anaplasma phagocytophilum</em> without culture or enrichment.</p>
+            </div>
+            <img class="news-thumb" src="/assets/images/news/jesse-nemca-2026.jpg" alt="Jesse Matijevic at NMCA 2026">
+        </article>
+
+        <article class="news-item">
+            <div>
                 <div class="news-date">September 2026</div>
                 <h3 class="news-title">Joining the Frank H. Netter MD School of Medicine</h3>
                 <p class="news-description">Dr. Wolujewicz joined the Department of Medical Sciences at the Frank H. Netter MD School of Medicine as Assistant Professor, teaching in the pre-clerkship neuroscience curriculum. He keeps a joint appointment in Biomedical Sciences in the School of Health Sciences.</p>
