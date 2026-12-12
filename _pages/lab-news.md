@@ -343,7 +343,7 @@ permalink: /lab-news/
             <div>
                 <div class="news-date">December 2026</div>
                 <h3 class="news-title">Nanopore Tick Surveillance Paper Accepted</h3>
-                <p class="news-description">The lab's nanopore metagenomics study in blacklegged ticks was accepted in <em>Vector-Borne and Zoonotic Diseases</em>. The work is a collaboration between the lab and Dr. Goudarz Molaei's lab at the Connecticut Agricultural Experiment Station, with Dr. Christian Eggers of Biomedical Sciences at Quinnipiac. It showed showed that adaptive sampling captures <em>Borrelia burgdorferi</em>, <em>Babesia microti</em>, and <em>Anaplasma phagocytophilum</em> with high specificity while also recovering the surrounding tick microbiome, which targeted PCR cannot do.</p>
+                <p class="news-description">The lab's nanopore metagenomics study in blacklegged ticks was accepted in <em>Vector-Borne and Zoonotic Diseases</em>. This work is a result of a great collaboration with Dr. Goudarz Molaei's lab at the Connecticut Agricultural Experiment Station as well as Dr. Christian Eggers at Quinnipiac. This study showed that nanopore adaptive sampling captures <em>Borrelia burgdorferi</em>, <em>Babesia microti</em>, and <em>Anaplasma phagocytophilum</em> with high specificity while also recovering the surrounding tick microbiome, which targeted PCR cannot do.</p>
             </div>
             <img class="news-thumb news-thumb--logo" src="/assets/images/news/ixodes-ct-surveillance.png" alt="Ixodes scapularis life stages and Connecticut tick surveillance map">
         </article>
