@@ -370,7 +370,6 @@ permalink: /lab-news/
             <div>
                 <div class="news-date">June 2026</div>
                 <h3 class="news-title">Platform Presentation and Student Poster at BDRP 2026</h3>
-                <!-- TODO: add talk/poster titles; swap the logo for a meeting photo if you have one -->
                 <p class="news-description">At the 66th Annual Meeting of the Society for Birth Defects Research and Prevention in Washington, DC, Dr. Wolujewicz gave a platform presentation on tandem repeat expansions in myelomeningocele case-parent trios. Netter medical students Maya Puar and Katrina Etts (M4) co-presented a poster.</p>
             </div>
             <img class="news-thumb news-thumb--logo" src="/assets/images/bdrp-logo.png" alt="Society for Birth Defects Research and Prevention">
