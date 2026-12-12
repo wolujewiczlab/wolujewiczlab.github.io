@@ -2,3 +2,42 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Mobile navigation fix -->
+<style>
+@media (max-width: 768px) {
+  .greedy-nav__toggle {
+    display: block !important;
+    visibility: visible !important;
+    margin-left: auto !important;
+  }
+  .greedy-nav__toggle .navicon,
+  .greedy-nav__toggle .navicon::before,
+  .greedy-nav__toggle .navicon::after { background: #fff !important; }
+  .nav-dna-container { display: none !important; }
+}
+</style>
+<script>
+(function () {
+  function syncNav() {
+    var vis = document.querySelector('.greedy-nav .visible-links');
+    var hid = document.querySelector('.greedy-nav .hidden-links');
+    if (!vis || !hid) return;
+    if (window.matchMedia('(max-width: 768px)').matches) {
+      if (!hid.querySelector('[data-navclone]')) {
+        Array.prototype.forEach.call(vis.children, function (li) {
+          var c = li.cloneNode(true);
+          c.setAttribute('data-navclone', '1');
+          hid.appendChild(c);
+        });
+      }
+    } else {
+      Array.prototype.forEach.call(hid.querySelectorAll('[data-navclone]'), function (n) { n.remove(); });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncNav);
+  else syncNav();
+  window.addEventListener('resize', syncNav);
+  setTimeout(syncNav, 400);
+})();
+</script>
