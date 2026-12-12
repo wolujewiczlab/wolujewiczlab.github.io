@@ -341,6 +341,15 @@ permalink: /lab-news/
 
 <article class="news-item">
             <div>
+                <div class="news-date">December 2026</div>
+                <h3 class="news-title">Nanopore Tick Surveillance Paper Accepted</h3>
+                <p class="news-description">The lab's nanopore metagenomics study in blacklegged ticks was accepted in <em>Vector-Borne and Zoonotic Diseases</em>. The work is a collaboration between the lab and Dr. Goudarz Molaei's lab at the Connecticut Agricultural Experiment Station, with Dr. Christian Eggers of Biomedical Sciences at Quinnipiac. It showed showed that adaptive sampling captures <em>Borrelia burgdorferi</em>, <em>Babesia microti</em>, and <em>Anaplasma phagocytophilum</em> with high specificity while also recovering the surrounding tick microbiome, which targeted PCR cannot do.</p>
+            </div>
+            <img class="news-thumb news-thumb--logo" src="/assets/images/news/ixodes-ct-surveillance.png" alt="Ixodes scapularis life stages and Connecticut tick surveillance map">
+        </article>
+
+<article class="news-item">
+            <div>
                 <div class="news-date">November 2026</div>
                 <h3 class="news-title">Audrey Chodkiewicz Presents at SfN 2026</h3>
                 <p class="news-description">Audrey Chodkiewicz presented "Hippocampal Gene Expression Profiles in Rat Models of Early-Life and Chronic Unpredictable Stress" at Neuroscience 2026, the Society for Neuroscience annual meeting in Washington, DC. The work is a collaboration with Dr. Adrienne Betz's lab in the Department of Psychology, comparing transcriptional profiles of maternal separation and chronic unpredictable stress models.</p>
