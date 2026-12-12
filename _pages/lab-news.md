@@ -339,6 +339,15 @@ permalink: /lab-news/
             <img class="news-thumb" src="/assets/images/news/jesse-nemca-2026.jpg" alt="Jesse Matijevic at NMCA 2026">
         </article>
 
+<article class="news-item">
+            <div>
+                <div class="news-date">November 2026</div>
+                <h3 class="news-title">Audrey Chodkiewicz Presents at SfN 2026</h3>
+                <p class="news-description">Audrey Chodkiewicz presented "Hippocampal Gene Expression Profiles in Rat Models of Early-Life and Chronic Unpredictable Stress" at Neuroscience 2026, the Society for Neuroscience annual meeting in Washington, DC. The work is a collaboration with Dr. Adrienne Betz's lab in the Department of Psychology, comparing transcriptional profiles of maternal separation and chronic unpredictable stress models.</p>
+            </div>
+            <img class="news-thumb" src="/assets/images/news/audrey-sfn-2026.jpg" alt="Audrey Chodkiewicz at SfN 2026">
+        </article>
+
         <article class="news-item">
             <div>
                 <div class="news-date">September 2026</div>
